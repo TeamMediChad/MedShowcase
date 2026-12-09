@@ -2917,6 +2917,10 @@
       {
         "name": "yanma",
         "type": "safarifailed"
+      },
+      {
+        "name": "lapras",
+        "type": "safarifailed"
       }
     ],
     "vendidos": [
