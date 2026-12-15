@@ -1920,6 +1920,10 @@
       {
         "name": "mudkip",
         "type": "egg"
+      },
+      {
+        "name": "poliwhirl",
+        "type": "safari"
       }
     ],
     "perdidos": [],
@@ -4624,7 +4628,8 @@
       "pikachu",
       "palpitoad",
       "poochyena",
-      "kingler"
+      "kingler",
+      "bidoof"
     ],
     "destacados": [
       {
