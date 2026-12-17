@@ -3724,6 +3724,10 @@
       {
         "name": "forretress",
         "type": "normal"
+      },
+      {
+        "name": "luvdisc",
+        "type": "secret"
       }
     ],
     "perdidos": [
