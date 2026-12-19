@@ -150,7 +150,6 @@ TEAM_KEYS.forEach(t => {
     <div class="team-panel-inner">
       <div class="team-head" title="">
         <div class="leader-img">
-          <img class="leader-bg" src="../img/Shiny war/lider-${cfg.img}.png" alt="">
         </div>
         <div class="team-meta">
           <span class="team-name">${cfg.nombre}</span>
