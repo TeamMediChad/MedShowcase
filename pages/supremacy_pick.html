@@ -15,9 +15,9 @@
 <body class="background">
 
   <div class="fixed-background"></div>
-  
+
   <div class="topnav">
-    <a href="./showcase.html""><img src="../img/Icons/icon2.png" alt="icon" class="nav-icon">MeD Showcase</a>
+    <a href="./showcase.html"><img src="../img/Icons/icon2.png" alt="icon" class="nav-icon">MeD Showcase</a>
     <a href="./shinyrace.html"><img src="../img/Icons/race.png" alt="icon" class="nav-icon">Shiny Race</a>
     <a href="./shinydex.html"><img src="../img/Icons/pokedex.png" alt="icon" class="nav-icon">Shinydex</a>
     <a href="./donaciones.html"><img src="../img/Icons/Monedero.png" alt="icon" class="nav-icon">Donaciones</a>
@@ -25,38 +25,32 @@
 
   <div id="main-content">
 
-     <div class="top-wrap" style="font-family: Retro;">
-      <img class="war-title" src="../img/Shiny war/vs.png" alt="title">
-    </div>
-
-    <div id="equipos-container"
-        class="grid grid-cols-1 md:grid-cols-2 gap-6 p-4 text-white">
-    </div>
-
-
-    <header id="titulo-supremacy" class="big-title2">Números</header>
-
-    <div id="tabla-supremacy-pick" class="premio-list"></div>
-
-    <div id="modal" class="hidden modal fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center">
-      <div class="max-w-sm w-full relative modal-content">
-
-        <h2 id="modal-name" class="modal-name text-center font-bold"></h2>
-
-        <div class="flex justify-center mb-4">
-          <img id="modal-img">
-        </div>
-
-        <p class="text-center modal-text">Seleccionar equipo:</p>
-
-        <div class="grid grid-cols-1 gap-2">
-          <button id="btn-fire"   onclick="add('Fire')" class="text-white fire-btn">Team Fire</button>
-          <button id="btn-ice"    onclick="add('Ice')" class="text-white ice-btn">Team Ice</button>
-        </div>
-
-        <button id="modal-close" class="absolute top-2 right-3 text-xl font-bold">×</button>
+    <!-- Barra de draft: controles -->
+    <div id="draft-bar" class="draft-bar">
+      <div class="draft-controls">
+        <input id="search" class="draft-search" type="text" placeholder="Buscar participante..." autocomplete="off">
+        <button id="btn-first" class="draft-btn" type="button" title="Cambiar qué equipo pickea primero">Empieza: White</button>
+        <button id="btn-undo" class="draft-btn" type="button" title="Deshacer (Ctrl+Z)">Deshacer</button>
+        <button id="btn-reset" class="draft-btn" type="button">Reiniciar</button>
       </div>
     </div>
+
+    <div class="draft-layout">
+      <section id="panel-White" class="team-panel" data-team="White"></section>
+
+      <main class="pool-wrap">
+        <div class="pool-header">
+          <span id="pool-count" class="pool-count"></span>
+          <span class="pool-hint">Click o arrastra al equipo en turno · Enter en la búsqueda pickea el primero</span>
+        </div>
+        <div id="pool" class="pool-grid"></div>
+        <div id="pool-empty" class="pool-empty hidden"></div>
+      </main>
+
+      <section id="panel-Black" class="team-panel" data-team="Black"></section>
+    </div>
+
+    <div id="toast" class="toast"></div>
 
     <script src="../scripts/participantes.js"></script>
     <script src="../scripts/supremacy.js"></script>
