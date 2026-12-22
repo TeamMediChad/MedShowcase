@@ -1926,7 +1926,12 @@
         "type": "safari"
       }
     ],
-    "perdidos": [],
+    "perdidos": [
+      {
+        "name": "poliwhirl",
+        "type": "safarifailed"
+      }
+    ],
     "vendidos": []
   },
   "Felijeicops": {
@@ -2116,7 +2121,8 @@
       "dwebble",
       "dwebble",
       "dwebble",
-      "dwebble"
+      "dwebble",
+      "sigilyph"
     ],
     "destacados": [
       {
