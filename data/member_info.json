@@ -2933,6 +2933,10 @@
       {
         "name": "ducklett",
         "type": "egg"
+      },
+      {
+        "name": "marill",
+        "type": "safari"
       }
     ],
     "perdidos": [
@@ -6408,6 +6412,14 @@
       {
         "name": "woobat",
         "type": "sold"
+      },
+      {
+        "name": "marill",
+        "type": "safari"
+      },
+      {
+        "name": "porygon",
+        "type": "egg"
       }
     ],
     "perdidos": [],
