@@ -1925,6 +1925,10 @@
       {
         "name": "poliwhirl",
         "type": "safari"
+      },
+      {
+        "name": "magikarp",
+        "type": "safari"
       }
     ],
     "perdidos": [
@@ -4151,7 +4155,8 @@
       "altaria",
       "weezing",
       "graveler",
-      "graveler"
+      "graveler",
+      "snorunt"
     ],
     "destacados": [
       {
