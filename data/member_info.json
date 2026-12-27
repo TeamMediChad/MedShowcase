@@ -3978,6 +3978,10 @@
       {
         "name": "aipom",
         "type": "normal"
+      },
+      {
+        "name": "luvdisc",
+        "type": "normal"
       }
     ],
     "perdidos": [],
