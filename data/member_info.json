@@ -4813,7 +4813,8 @@
       "palpitoad",
       "palpitoad",
       "heracross",
-      "mantine"
+      "mantine",
+      "swinub"
     ],
     "destacados": [
       {
@@ -6670,6 +6671,10 @@
       {
         "name": "drowzee",
         "type": "swarm"
+      },
+      {
+        "name": "luvdisc",
+        "type": "normal"
       }
     ],
     "perdidos": [
@@ -6983,7 +6988,8 @@
       "snubbull",
       "fearow",
       "loudred",
-      "swinub"
+      "swinub",
+      "donphan"
     ],
     "destacados": [
       {
