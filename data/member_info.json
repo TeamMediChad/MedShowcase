@@ -1724,6 +1724,10 @@
       {
         "name": "luvdisc",
         "type": "normal"
+      },
+      {
+        "name": "carnivine",
+        "type": "safari"
       }
     ],
     "perdidos": [
