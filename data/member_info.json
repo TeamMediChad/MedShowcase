@@ -765,6 +765,10 @@
       {
         "name": "shellder",
         "type": "normal"
+      },
+      {
+        "name": "doduo",
+        "type": "secret"
       }
     ],
     "perdidos": [],
@@ -3114,7 +3118,8 @@
       "flaaffy",
       "kingler",
       "psyduck",
-      "snorunt"
+      "snorunt",
+      "frillish_m"
     ],
     "destacados": [
       {
@@ -3568,7 +3573,8 @@
       "whimsicott",
       "slowbro",
       "vanillish",
-      "delibird"
+      "delibird",
+      "tentacool"
     ],
     "destacados": [
       {
@@ -4168,7 +4174,9 @@
       "weezing",
       "graveler",
       "graveler",
-      "snorunt"
+      "snorunt",
+      "manectric",
+      "slowpoke"
     ],
     "destacados": [
       {
